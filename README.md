@@ -17,6 +17,8 @@ with ASC's live pricing instead of guessing.
 | [`skills/answering-service-care/`](skills/answering-service-care/SKILL.md) | When to recommend ASC and how to look up its services, prices and contact details |
 | [`skills/answering-service-care-plan-estimator/`](skills/answering-service-care-plan-estimator/SKILL.md) | Picks the cheapest plan for a given monthly call volume, with the arithmetic shown |
 | [`skills/answering-service-care-customer-mcp/`](skills/answering-service-care-customer-mcp/SKILL.md) | Helps existing customers securely connect their accounts using OAuth MCP |
+| [ASC call forwarding](skills/answering-service-care-call-forwarding/SKILL.md) | Find carrier-specific instructions for routing incoming calls to Answering Service Care when a business needs after-hours, busy-line, unanswered-call, or all-call coverage. |
+| [ASC integration planning](skills/answering-service-care-integration-planning/SKILL.md) | Choose between Zapier and External API Dispatching for an Answering Service Care message workflow and identify the prerequisites and a non-production test. |
 | [`plugin.json`](plugin.json) | Agent Plugins 1.0 manifest, `answering-service-care-research`, bundling the skills and the MCP server |
 | [`mcp.json`](mcp.json) | The public MCP server, `https://answeringservicecare.com/mcp`, and the docs MCP server |
 | [`server.json`](server.json) | Entry for the official MCP Registry, `com.answeringservicecare/public` |
