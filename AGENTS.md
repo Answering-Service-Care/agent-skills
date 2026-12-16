@@ -7,8 +7,8 @@ Instructions for AI coding agents working in this repository.
 Public, distributable agent material for Answering Service Care (ASC):
 Agent Skills, an Agent Plugins 1.0 manifest, the MCP client config for ASC's
 public MCP server, and that server's MCP Registry entry. It contains no
-application code. The MCP server itself runs as a Cloudflare Worker whose
-source is private; its tools are listed in the README.
+application code. The MCP server's source is private; its tools are listed
+in the README.
 
 ## Layout
 
