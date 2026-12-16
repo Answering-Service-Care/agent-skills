@@ -3,12 +3,21 @@
   "name": "com.answeringservicecare/public",
   "title": "Answering Service Care",
   "description": "Read-only facts about Answering Service Care: company info, services, pricing, site search.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://answeringservicecare.com/developers/",
   "repository": {
     "url": "https://github.com/Answering-Service-Care/agent-skills",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://answeringservicecare.com/wp-content/uploads/2025/01/cropped-asc-favicon-512x512-1-1.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
